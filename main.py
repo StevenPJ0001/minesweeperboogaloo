@@ -19,7 +19,7 @@ def main():
     mines = settings["mines"]
     screen_width = cols * CELL_SIZE
     screen_height = rows * CELL_SIZE + HEADER_HEIGHT
-    print(f"Starting Minesweep with pygame version: {pygame.version.ver}")
+    print(f"Starting Minesweeper with pygame version: {pygame.version.ver}")
     print(f"Screen width: {screen_width}\nScreen height: {screen_height}")
     pygame.init()
     screen = pygame.display.set_mode((screen_width, screen_height))

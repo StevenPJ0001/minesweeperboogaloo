@@ -11,7 +11,7 @@ This project is a classic minesweeper clone built from scratch in Python using p
 
 1. Clone the repository:
 ```bash
-git clone <placeholder>
+git clone <https://github.com/StevenPJ0001/minesweeperboogaloo.git>
 cd minesweeperboogaloo
 ```
 
